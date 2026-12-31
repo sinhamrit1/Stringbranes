@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stringbranes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Stringbranes</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="research.html">AI & Theory</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">AI for Theoretical Physics</span>
+          <h1>The strings, branes and gravitons are a mystery. AI helps us solve the hard parts.</h1>
+          <p class="lead">
+            Stringbranes uses machine learning and symbolic search to tackle open problems in theoretical physics, turning intractable calculations into structures humans can verify and learn from.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="research.html">See how AI is used</a>
+            <a class="btn" href="about.html">About Stringbranes</a>
+          </div>
+        </div>
+
+        <div class="canvas-card">
+          <canvas id="string-canvas" width="520" height="290"></canvas>
+          <div class="mode-controls" role="group" aria-label="Oscillation mode">
+            <button class="mode-btn active" data-mode="open-1">Open n=1</button>
+            <button class="mode-btn" data-mode="open-2">Open n=2</button>
+            <button class="mode-btn" data-mode="closed">Closed loop</button>
+            <button class="mode-btn" data-mode="brane">Branes</button>
+          </div>
+          <div class="canvas-meta">
+            <span id="mode-label">Dirichlet endpoints, mode n=1</span>
+            <span id="energy-label">massless / vector</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="eyebrow">Where AI Fits</span>
+          <h2>Three problems too large for hand calculation alone</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="cell">
+            <span class="cell-num">01 / Amplitudes</span>
+            <h3>Simplifying scattering expressions</h3>
+            <p>
+              Symbolic models shrink massive intermediate expressions in gauge and graviton scattering while keeping exact numerical checks at every step.
+            </p>
+            <a class="cell-link" href="research.html#amplitudes">Read note</a>
+          </div>
+          <div class="cell">
+            <span class="cell-num">02 / Geometry</span>
+            <h3>Scanning extra dimensions</h3>
+            <p>
+              Graph networks rank candidate Calabi-Yau geometries and flux configurations so physicists spend time only on the most viable vacua.
+            </p>
+            <a class="cell-link" href="research.html#geometry">Read note</a>
+          </div>
+          <div class="cell">
+            <span class="cell-num">03 / Dualities</span>
+            <h3>Surfacing hidden symmetries</h3>
+            <p>
+              Representation learning checks spectral and partition-function data for patterns that point toward new links between seemingly separate theories.
+            </p>
+            <a class="cell-link" href="research.html#dualities">Read note</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="wrap">
+        <p class="statement-text">
+          AI does not replace mathematical rigor in physics. It narrows down a huge space of possibilities so theorists can focus on proofs, physical meaning, and clear explanation.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Stringbranes</span>
+      <div class="footer-links">
+        <a href="research.html">AI &amp; Theory</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/strings.js"></script>
+</body>
+</html>

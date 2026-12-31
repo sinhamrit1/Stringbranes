@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI &amp; Theory | Stringbranes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Stringbranes</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="research.html" aria-current="page">AI & Theory</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap narrow">
+        <span class="eyebrow">AI &amp; Theory</span>
+        <h1>Using AI as a working tool for theoretical physics.</h1>
+        <p class="lead">
+          Modern high-energy physics runs into combinatorial walls: millions of manifold choices, sprawling multi-loop integrals, and high-dimensional moduli spaces. Machine learning helps search them systematically.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="list-table">
+          <div class="list-row" id="amplitudes">
+            <span class="row-code">AREA-01</span>
+            <span class="row-title">Scattering amplitudes</span>
+            <span class="row-desc">
+              Tree-level and loop-level expressions in Yang-Mills and gravity blow up rapidly. Sequence models can propose shorter equivalent forms that are then verified algebraically.
+            </span>
+          </div>
+          <div class="list-row" id="geometry">
+            <span class="row-code">AREA-02</span>
+            <span class="row-title">String compactifications</span>
+            <span class="row-desc">
+              Searching Calabi-Yau manifolds and flux vacua by brute force is impractical. Classifiers and graph neural networks filter out inconsistent regions early in the pipeline.
+            </span>
+          </div>
+          <div class="list-row" id="dualities">
+            <span class="row-code">AREA-03</span>
+            <span class="row-title">Dualities and symmetries</span>
+            <span class="row-desc">
+              Embedding spectra and invariants into low-dimensional spaces helps test whether weak-strong dualities and hidden constraints show up directly in the data.
+            </span>
+          </div>
+          <div class="list-row">
+            <span class="row-code">AREA-04</span>
+            <span class="row-title">Symbolic conjectures</span>
+            <span class="row-desc">
+              Instead of leaving results inside a black-box network, models are paired with symbolic regression to output readable formulas that a physicist can prove or refute.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Stringbranes</span>
+      <div class="footer-links">
+        <a href="research.html">AI &amp; Theory</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
